@@ -126,59 +126,25 @@ Blender rendered up to 6016 × 3384 (aprox.), while SRT rendered up to 15360
 
 16K EXR Multilayer image, yes. With 8 View Layers, and a lot of passes each one of them. But here is the problem: 12 EXR split files rendered, 14.9GB. To be able to work with that, we need a really good computer (Blender's RAM memory reaches 300GB while previewing, only one View Layer, and it takes almost 6 minutes to show up). 
 
+## Links:
 
-SRT is compatible with Blender 2.93.3 to 3.6
+Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool 
 
-Because of the way SRT works (at least yet), there is no preview while rendering, and Blender UI gets locked. Unfortunately to cancel the render 
-process you need to kill blender app manually. (Something I'm trying hard to solve)
+BlenderMarket: https://blendermarket.com/products/split-render-tool 
 
-GPUs with 512, 1GB and 2GB might not be able to render big resolutions (8K +). This limitation will be removed in the future. 
+Video: https://youtu.be/YtLWObFs2yU 
 
-By default the output is set to a new folder in Blender' s file folder, called as the Blend file. And the images names start with "srt_" 
-followed by frame number (ex: srt_0012.xxx)
+## Documentation:
 
+### Guides and Info
 
+- [How to install this add-on](https://github.com/OlyDJ/SplitRenderTool/wiki/How-to-install-this-addon)
+- [How to use this add-on](https://github.com/OlyDJ/SplitRenderTool/wiki/How-to-use-this-addon)
 
-How to install this addon:
+### Changelog
 
-- Download the zip file.
-- Open Blender and go to Edit - Settings
-- Go to Add-ons Tab.
-- Press Install button, and search for the downloaded zip file.
-- Select it and press Install
-- Just click the box to enable it and you are ready to go.
+- [Changelog](https://github.com/OlyDJ/SplitRenderTool/wiki/Changelog)
 
+### Troubleshooting
 
-How to use this addon:
-
-First steps
-	
-- Due to the nature of SRT, the project file from within its executed will be slightly modified and saved. SRT automatically detects any failure
-  on its processes, and shows a button to fix them (if is the case). Anyway, it is A GOOD PRACTICE to duplicate your original project (to have a
-  backup of it) before use SRT.
-
-
-Split Render
-	
-- Set your scene settings as usual (file format, resolution, start and end frames, passes, etc)
-- Select number of splits in addon preferences (I've managed to render a 16k image with 6 splits in an AMD RADEON 570 4GB, but it depends on the
-  complexity of the project too) (NOTE: the more splits, the more time will spent to finish the image)
-- And click Render image or Render animation button
-- You can separate passes into different files (Only OpenEXR Multilayer format) by enabling Separate layers
-- You can enable Use Blender's output, to render files where you want (if output is a folder, the name of files will be "srt_xxxx.xxx")
-- You can enable Don't delete cropped files to preserve , split files
-
-
-Animated border	
-
-- Set your scene settings as usual (file format, resolution, start and end frames, passes, etc).
-- Jump to the frame you want to add key, expand Animated border settings tab, set the crop region to your liking, and press Add keyframe button.
-- You need at least 2 keyframes (obviously) to Bake the animation (in order to setup all frames between keyframes).
-- Then you can press Render animated border button (it will render from start frame to end frame)
-- You can enable Create final composition file, and you will end up with a new Blender file called as the original one, plus "_COMPOSITION"
-  (ex: AmazingCube.blend > AmazingCube_COMPOSITOR.blend). There will be two image nodes, the second one is connected to some nodes in order to
-  blur the edges (The first one will be your original render)
-- You can enable Use ellipse mask, so the blur will be based on an ellipse shape instead of square shape
-- You can use the slider to control the blur size on edges (in pixels)
-	(NOTE: Because it is in pixels, you will need to adjust this value depending on final resolution. 15-30 pixels is ok for 1920x1080 resolution)
-
+- [Most asked question](https://github.com/OlyDJ/SplitRenderTool/wiki/Most-asked-questions)
