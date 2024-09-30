@@ -13,11 +13,11 @@ SRT goes far away from other similar add-ons, being able to render single frames
 
 ## Functionalities:
 
-- [__Split Render__](https://github.com/OlyDJ/SplitRenderTool4/wiki#split-render): Split render screen into tiles and merge them without any user interaction (single frame or animation) in Compositior Editor. It creates a new Blender file, with all that splits already merged inside a group node (one group for each enabled View Layer), with all its passes (similar to an Image node with a multilayer file), ready to start your own composition.
+- [**Split Render**](https://github.com/OlyDJ/SplitRenderTool4/wiki#split-render): Split render screen into tiles and merge them without any user interaction (single frame or animation) in Compositor Editor. It creates a new Blender file, with all that splits already merged inside a group node (one group for each enabled View Layer), with all its passes (similar to an Image node with a multilayer file), ready to start your own composition.
 
-- [__Animated Border Render__](https://github.com/OlyDJ/SplitRenderTool4/wiki#animated-border-render): Create Border Region keyframes along the timeline, and create a new Blender file with one Composition group node for each enabled View Layer (with all its passes), ready to add the original image sequence. 
+- [**Animated Border Render**](https://github.com/OlyDJ/SplitRenderTool4/wiki#animated-border-render): Create Border Region keyframes along the timeline, and create a new Blender file with one Composition group node for each enabled View Layer (with all its passes), ready to add the original image sequence. 
 
-- [__Object Border Render__](https://github.com/OlyDJ/SplitRenderTool4/wiki#object-border-render): Render selected object/s region on screen, and create a new Blender file with one Composition group node for each enabled View Layer (with all its passes), ready to add the original image sequence. 
+- [**Object Border Render**](https://github.com/OlyDJ/SplitRenderTool4/wiki#object-border-render): Render selected object/s region on screen, and create a new Blender file with one Composition group node for each enabled View Layer (with all its passes), ready to add the original image sequence. 
 
 Split Render Tool 4 is the next generation of Split Render Tool add-on. It had been re-coded from scratch taking the initial ideas, but re-thinking its methods to be more efficient in terms of render times and resources consumption. 
 
@@ -105,11 +105,26 @@ Blender rendered up to 880 × 460 (aprox.), while SRT rendered 3840 × 2160 on s
 
 Obviously, the more the splits, the more the amount of time. With 6 splits almost finishes 1080 resolution, in 38 minutes (which means that at 12 splits is more than enough to finish it). But if you render with 24 splits the same resolution, it took almost double the time than with 6 splits. So it is important to adjust number of splits for each project, in order to minimize render times. 
 
-
 ##
 
-"Use Blender's output". By default SRT creates a directory where your .blend file is, and with the same name. Split images have always same name: "srt_0005_0210.exr", where 0005 is the split number and 0210 is the frame number. 
+Hardware: Windows 10, Asus DUAL RTX 3060 12GB, AMD Ryzen 3 1200x, 40GB RAM
 
+Blender render:
+
+- Above 6144 × 3456: "Out of GPU memory" after 13min.
+
+SRT 6 splits (3 × 2): 
+
+- At 6144 × 3456: render finished after 26min.
+- At 8192 × 4608: render finished after 56min.
+
+SRT 12 splits (4 × 3): 
+
+- At 15360 × 8640: render finished after 2 hours and 12 minutes.
+
+Blender rendered up to 6016 × 3384 (aprox.), while SRT rendered up to 15360 × 8640 on same computer, GPU, project and settings. 
+
+16K EXR Multilayer image, yes. With 8 View Layers, and a lot of passes each one of them. But here is the problem: 12 EXR split files rendered, 14.9GB. To be able to work with that, we need a really good computer (Blender's RAM memory reaches 300GB while previewing, only one View Layer, and it takes almost 6 minutes to show up). 
 
 
 SRT is compatible with Blender 2.93.3 to 3.6
