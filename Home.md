@@ -74,11 +74,9 @@ This feature is similar to Animated Border. Select one or more objects and bake 
 
 ## Links:
 
-Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool 
-
-BlenderMarket: https://blendermarket.com/products/split-render-tool 
-
-Video: https://youtu.be/YtLWObFs2yU 
+- Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool 
+- BlenderMarket: https://blendermarket.com/products/split-render-tool 
+- Video: https://youtu.be/YtLWObFs2yU 
 
 ## Documentation:
 
