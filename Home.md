@@ -82,8 +82,8 @@ This feature is similar to Animated Border. Select one or more objects and bake 
 
 ### Guides and Info
 
-- [How to install this add-on](https://github.com/OlyDJ/SplitRenderTool4/wiki/How-to-install-this-add-on)
-- [How to use this add-on](https://github.com/OlyDJ/SplitRenderTool4/wiki/How-to-use-this-add-on)
+- [How to install this add-on](https://github.com/OlyDJ/SplitRenderTool4/wiki/How-to-install-this-add%E2%80%90on)
+- [How to use this add-on](https://github.com/OlyDJ/SplitRenderTool4/wiki/How-to-use-this-add%E2%80%90on)
 
 ### Changelog
 
