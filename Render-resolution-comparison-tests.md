@@ -1,31 +1,41 @@
-### Hardware: 
+# Hardware: 
 
-MacOS Sonoma, Asus ATI RX570 4GB, AMD Ryzen 5 5600x, 48GB RAM
+### MacOS Sonoma, Asus ATI RX570 4GB, AMD Ryzen 5 5600x, 48GB RAM
+
+## Blender render:
 
 ![Test_01](https://github.com/user-attachments/assets/23cd28ae-affb-4753-8a9b-396b652c6236)
 
-Blender render:
+- At 850 × 474: render finished after 8min.
+- At 875 × 487: "Out of GPU memory" error after 2min.
 
-- Above 900 × 500: "Out of GPU memory" after 8min.
+## SRT4 render:
 
-SRT 6 splits (3 × 2): 
+### 6 splits (3 × 2): 
+
+![Test_02](https://github.com/user-attachments/assets/fda293b6-4e18-458a-9e09-a552dfb37708)
+
+- At 875 × 487: render finished after 16min.
 
 - At 1280 × 720: render finished after 23min.	
+
 - At 1920 × 1080: GPU error in last split, after 27min. Rendered again (only last split), and finished after 9min. Total time: 38min.
 
-SRT 24 splits (6 × 4): 
+### 24 splits (6 × 4): 
 
 - At 1920 × 1080: render finished after 1h 12min.
 - At 2560 × 1440: GPU error at split 15, after 59min. Rendered again (only last 10 splits), and finished after 42min. Total time: 1h 41min.
 
-SRT 96 splits (12 × 8):
+### 96 splits (12 × 8):
 
 - At 2560 × 1440: render finished after 3h 23min.
 - At 3840 × 2160: GPU error at split 48, after 2h 8min. Rendered again (from split 48), and finished after 2h 13min. Total time: 4h 21min.
 
-SRT 192 splits (16 x 12):
+### 192 splits (16 x 12):
 
 - At 3840 × 2160: render finished after 5h 57min.
+
+## Results:
 
 Blender rendered up to 880 × 460 (aprox.), while SRT rendered 3840 × 2160 on same computer, GPU, project and settings. Not tested 384 splits.
 
@@ -33,11 +43,11 @@ Obviously, the more the splits, the more the amount of time. With 6 splits almos
 
 ##
 
-### Hardware: 
+# Hardware: 
 
-Windows 10, Asus DUAL RTX 3060 12GB, AMD Ryzen 3 1200x, 40GB RAM
+### Windows 10, Asus DUAL RTX 3060 12GB, AMD Ryzen 3 1200x, 40GB RAM
 
-Blender render:
+## Blender render:
 
 - Above 6144 × 3456: "Out of GPU memory" after 13min.
 
