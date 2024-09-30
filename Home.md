@@ -91,4 +91,4 @@ This feature is similar to Animated Border. Select one or more objects and bake 
 
 ### Troubleshooting
 
-- [Most asked question](https://github.com/OlyDJ/SplitRenderTool4/wiki/Most-asked-questions)
+- [Most asked questions](https://github.com/OlyDJ/SplitRenderTool4/wiki/Most-asked-questions)
