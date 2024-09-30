@@ -17,7 +17,7 @@ SRT goes far away from other similar add-ons, being able to render single frames
 
 - [__Animated Border Render__](https://github.com/OlyDJ/SplitRenderTool4/wiki#animated-border-render): Create Border Region keyframes along the timeline, and create a new Blender file with one Composition group node for each enabled View Layer (with all its passes), ready to add the original image sequence. 
 
-- [__Object Based Render__](https://github.com/OlyDJ/SplitRenderTool4/wiki#object-based-render): Render selected object/s region on screen, and create a new Blender file with one Composition group node for each enabled View Layer (with all its passes), ready to add the original image sequence. 
+- [__Object Border Render__](https://github.com/OlyDJ/SplitRenderTool4/wiki#object-border-render): Render selected object/s region on screen, and create a new Blender file with one Composition group node for each enabled View Layer (with all its passes), ready to add the original image sequence. 
 
 Split Render Tool 4 is the next generation of Split Render Tool add-on. It had been re-coded from scratch taking the initial ideas, but re-thinking its methods to be more efficient in terms of render times and resources consumption. 
 
