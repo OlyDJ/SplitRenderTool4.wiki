@@ -1,0 +1,53 @@
+### Hardware: 
+
+MacOS Sonoma, Asus ATI RX570 4GB, AMD Ryzen 5 5600x, 48GB RAM
+
+Blender render:
+
+- Above 900 × 500: "Out of GPU memory" after 8min.
+
+SRT 6 splits (3 × 2): 
+
+- At 1280 × 720: render finished after 23min.	
+- At 1920 × 1080: GPU error in last split, after 27min. Rendered again (only last split), and finished after 9min. Total time: 38min.
+
+SRT 24 splits (6 × 4): 
+
+- At 1920 × 1080: render finished after 1h 12min.
+- At 2560 × 1440: GPU error at split 15, after 59min. Rendered again (only last 10 splits), and finished after 42min. Total time: 1h 41min.
+
+SRT 96 splits (12 × 8):
+
+- At 2560 × 1440: render finished after 3h 23min.
+- At 3840 × 2160: GPU error at split 48, after 2h 8min. Rendered again (from split 48), and finished after 2h 13min. Total time: 4h 21min.
+
+SRT 192 splits (16 x 12):
+
+- At 3840 × 2160: render finished after 5h 57min.
+
+Blender rendered up to 880 × 460 (aprox.), while SRT rendered 3840 × 2160 on same computer, GPU, project and settings. Not tested 384 splits.
+
+Obviously, the more the splits, the more the amount of time. With 6 splits almost finishes 1080 resolution, in 38 minutes (which means that at 12 splits is more than enough to finish it). But if you render with 24 splits the same resolution, it took almost double the time than with 6 splits. So it is important to adjust number of splits for each project, in order to minimize render times. 
+
+##
+
+### Hardware: 
+
+Windows 10, Asus DUAL RTX 3060 12GB, AMD Ryzen 3 1200x, 40GB RAM
+
+Blender render:
+
+- Above 6144 × 3456: "Out of GPU memory" after 13min.
+
+SRT 6 splits (3 × 2): 
+
+- At 6144 × 3456: render finished after 26min.
+- At 8192 × 4608: render finished after 56min.
+
+SRT 12 splits (4 × 3): 
+
+- At 15360 × 8640: render finished after 2 hours and 12 minutes.
+
+Blender rendered up to 6016 × 3384 (aprox.), while SRT rendered up to 15360 × 8640 on same computer, GPU, project and settings. 
+
+16K EXR Multilayer image, yes. With 8 View Layers, and a lot of passes each one of them. But here is the problem: 12 EXR split files rendered, 14.9GB. To be able to work with that, we need a really good computer (Blender's RAM memory reaches 300GB while previewing, only one View Layer, and it takes almost 6 minutes to show up). 
