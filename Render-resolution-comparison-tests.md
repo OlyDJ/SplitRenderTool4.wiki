@@ -2,6 +2,8 @@
 
 MacOS Sonoma, Asus ATI RX570 4GB, AMD Ryzen 5 5600x, 48GB RAM
 
+![Test_01](https://github.com/user-attachments/assets/23cd28ae-affb-4753-8a9b-396b652c6236)
+
 Blender render:
 
 - Above 900 × 500: "Out of GPU memory" after 8min.
