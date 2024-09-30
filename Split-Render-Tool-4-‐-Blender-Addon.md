@@ -1,5 +1,3 @@
-### Animated border region, Object based and Splits based renders
-
 Are you getting "System is out of GPU memory" error? Do you want/need to render a 32K image? Did you render a sequence in which one object is wrong, but you don't want to render the whole sequence again? Do you have some older graphics cards (2GB, 4GB, etc) that can't process any of your projects? Split Render Tool is the add-on you need.
 
 Supports Blender 4.1+, both Cycles and Eevee engines, and both OSX and Windows. (Blender versions below 4.1 as well as Linux systems had not been tested)
@@ -12,11 +10,11 @@ SRT goes far away from other similar add-ons, being able to render single frames
 
 ## Functionalities:
 
-- [**Split Render**](https://github.com/OlyDJ/SplitRenderTool4/wiki#split-render): Split render screen into tiles and merge them without any user interaction (single frame or animation) in Compositor Editor. It creates a new Blender file, with all that splits already merged inside a group node (one group for each enabled View Layer), with all its passes (similar to an Image node with a multilayer file), ready to start your own composition.
+- [Split Render](https://github.com/OlyDJ/SplitRenderTool4/wiki#split-render): Split render screen into tiles and merge them without any user interaction (single frame or animation) in Compositor Editor. It creates a new Blender file, with all that splits already merged inside a group node (one group for each enabled View Layer), with all its passes (similar to an Image node with a multilayer file), ready to start your own composition.
 
-- [**Animated Border Render**](https://github.com/OlyDJ/SplitRenderTool4/wiki#animated-border-render): Create Border Region keyframes along the timeline, and create a new Blender file with one Composition group node for each enabled View Layer (with all its passes), ready to add the original image sequence. 
+- [Animated Border Render](https://github.com/OlyDJ/SplitRenderTool4/wiki#animated-border-render): Create Border Region keyframes along the timeline, and create a new Blender file with one Composition group node for each enabled View Layer (with all its passes), ready to add the original image sequence. 
 
-- [**Object Border Render**](https://github.com/OlyDJ/SplitRenderTool4/wiki#object-border-render): Render selected object/s region on screen, and create a new Blender file with one Composition group node for each enabled View Layer (with all its passes), ready to add the original image sequence. 
+- [Object Border Render](https://github.com/OlyDJ/SplitRenderTool4/wiki#object-border-render): Render selected object/s region on screen, and create a new Blender file with one Composition group node for each enabled View Layer (with all its passes), ready to add the original image sequence. 
 
 Split Render Tool 4 is the next generation of Split Render Tool add-on. It had been re-coded from scratch taking the initial ideas, but re-thinking its methods to be more efficient in terms of render times and resources consumption. 
 
@@ -25,7 +23,7 @@ Split Render Tool 4 is the next generation of Split Render Tool add-on. It had b
 
 ### Split Render
 
-It is well known that split a render into several pieces and merge them later has issues with Denoising internal AI. Blender Denoising works by analising all the image, processing all pixels, and returning the final image. So when we split an image, it just analise those pixels, but AI does not know what is beyond them. The resulting image after merge all pieces will have at the borders some pixels that will not match with the rest of the image. Leaving us with a useless image.
+It is well known that split a render into several pieces and merge them later has issues with Denoising internal AI. Blender Denoising works by analising all the image, processing all pixels, and returning the final image. So when we split an image, it just analize those pixels, but AI does not know what is beyond them. The resulting image after merge all pieces will have at the borders some pixels that will not match with the rest of the image. Leaving us with a useless image.
 
 SRT fixes that issue WITHOUT user interaction, using 2 different methods:
 
@@ -72,7 +70,6 @@ This feature is similar to Animated Border. Select one or more objects and bake 
 - **Margin amount**: Select objects amount of margin.
 
 
-
 ## Links:
 
 Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool 
@@ -85,13 +82,13 @@ Video: https://youtu.be/YtLWObFs2yU
 
 ### Guides and Info
 
-- [How to install this add-on](https://github.com/OlyDJ/SplitRenderTool/wiki/How-to-install-this-addon)
-- [How to use this add-on](https://github.com/OlyDJ/SplitRenderTool/wiki/How-to-use-this-addon)
+- [How to install this add-on](https://github.com/OlyDJ/SplitRenderTool4/wiki/How-to-install-this-addon)
+- [How to use this add-on](https://github.com/OlyDJ/SplitRenderTool4/wiki/How-to-use-this-addon)
 
 ### Changelog
 
-- [Changelog](https://github.com/OlyDJ/SplitRenderTool/wiki/Changelog)
+- [Changelog](https://github.com/OlyDJ/SplitRenderTool4/wiki/Changelog)
 
 ### Troubleshooting
 
-- [Most asked question](https://github.com/OlyDJ/SplitRenderTool/wiki/Most-asked-questions)
+- [Most asked question](https://github.com/OlyDJ/SplitRenderTool4/wiki/Most-asked-questions)
