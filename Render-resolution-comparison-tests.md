@@ -1,4 +1,6 @@
-# Hardware: 
+I've used exact same project for both tests. It has 9 View Layers, with a lot of passes each of them. It has Simplify enabled to limit all textures to 1K, limit subdivisions to 3, and child particles to 0.5. Tested on a RX570 4GB and a RTX3060 12GB, so I've increased for the RTX textures to 2K, subdivisions to 6, and child particles to 1.
+
+# Test 1: 
 
 ### MacOS Sonoma, Asus ATI RX570 4GB, AMD Ryzen 5 5600x, 48GB RAM
 
@@ -43,7 +45,7 @@ Obviously, the more the splits, the more the amount of time. With 6 splits almos
 
 ##
 
-# Hardware: 
+# Test 2: 
 
 ### Windows 10, Asus DUAL RTX 3060 12GB, AMD Ryzen 3 1200x, 40GB RAM
 
