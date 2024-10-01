@@ -34,7 +34,7 @@ SRT fixes that issue WITHOUT user interaction, using 2 different methods:
 
 Options:
 
-- **Splits**: Select number of splits (6, 12, 24, 48, 96, 192 or 384).
+- **Splits**: Select number of splits (Manual splits, 6, 12, 24, 48, 96, 192 or 384). "Manual splits" allow users to be more precise adjusting the splits, in order to save render time.
 - **Copy command line to clipboard**: Just open Terminal or CMD, paste and press enter. This way you can see the progress and all the processes.
 - **Enable Cycles debug**: You will see more information about each render step.
 - **Open Terminal/CMD**: Automatically open Terminal/CMD after copying CLI render command and closes Blender.
