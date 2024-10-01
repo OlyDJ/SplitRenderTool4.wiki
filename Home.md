@@ -32,6 +32,11 @@ SRT fixes that issue WITHOUT user interaction, using 2 different methods:
 - **Denoise Node**: Fix splits by using Denoising passes and Denoise node (Recommended).
 - **Border Render**: Fix splits by rendering extra images (Old method, slow, requires more disk space).
 
+Add-on preferences:
+
+- **Set Command line render as default**: Enabled will set default render to Command line, which has progress. Otherwise Blender UI will get blocked until it finishes rendering.
+- **Set Open Terminal/CMD as default**: Enabled will set "Open Terminal/CMD" option as default, that way Blender will close, Terminal/CMD will open, and you just need to paste and hit Enter.
+
 Options:
 
 - **Splits**: Select number of splits (Manual splits, 6, 12, 24, 48, 96, 192 or 384). "Manual splits" allow users to be more precise adjusting the splits, in order to save render time.
@@ -52,6 +57,12 @@ Options:
 
 This feature will save you a lot of render time. After a render, it can happen that some object are wrong, or you forgot to hide something, or just want to change some texture. You can create Border Region keyframes along the timeline (just like any other property). First you need to create keyframes using the in-built Keyframe System, then you must bake the animation (to process the rest of frames).
 
+Add-on preferences:
+
+- **Show Info panel**: Enabled will show a new panel in which you can check Resolution size and Render Border Region size.
+
+Options:
+
 - Animate border region like any other object.
 - Bake system to animate border. Create, Remove, Jump to First, Jump to previous, Jump to next, Jump to last, Bake animation, Reset bake and Reset keyframes buttons.
 - Preview Render Region while scrolling the timeline, like animating any object property (after bake).
@@ -63,6 +74,12 @@ This feature will save you a lot of render time. After a render, it can happen t
 ### Object Border Render
 
 This feature is similar to Animated Border. Select one or more objects and bake the animation (to process the rest of frames). 
+
+Add-on preferences:
+
+- **Show Info panel**: Enabled will show a new panel in which you can check Resolution size and Render Border Region size.
+
+Options:
 
 - Preview Render Region while scrolling the timeline, like animating any object property (after bake).
 - **Create final composition**: One group node for each enabled View Layer (with all its passes), ready to add the original image sequence.
