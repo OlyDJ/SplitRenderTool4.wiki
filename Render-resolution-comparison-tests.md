@@ -18,9 +18,7 @@ I've used exact same project for both tests. It has 9 View Layers, with a lot of
 ![Test_02](https://github.com/user-attachments/assets/fda293b6-4e18-458a-9e09-a552dfb37708)
 
 - At 875 × 487: render finished after 16min.
-
 - At 1280 × 720: render finished after 23min.	
-
 - At 1920 × 1080: GPU error in last split, after 27min. Rendered again (only last split), and finished after 9min. Total time: 38min.
 
 ### 24 splits (6 × 4): 
