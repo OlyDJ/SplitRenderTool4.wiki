@@ -56,7 +56,7 @@ Options:
 
 ### Animated Border Render
 
-This feature will save you a lot of render time. After a render, it can happen that some object are wrong, or you forgot to hide something, or just want to change some texture. You can create Border Region keyframes along the timeline (just like any other property). First you need to create keyframes using the in-built Keyframe System, then you must bake the animation (to process the rest of frames).
+This feature will save you a lot of render time. After a render, it can happen that some object is wrong, or you forgot to hide something, or just want to change some texture. You can create Border Region keyframes along the timeline (just like any other property). First you need to create keyframes using the in-built Keyframe System, then you must bake the animation (to process the rest of frames).
 
 Add-on preferences:
 
