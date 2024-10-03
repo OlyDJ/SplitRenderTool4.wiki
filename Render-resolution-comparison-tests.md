@@ -37,13 +37,13 @@ I have tested in RX570 4GB with Blender render different resolutions until get G
 
 - At 1920 × 1080: render finished after 57min.
 
+![SRT Render - 3840 x 2160 - 12splits](https://github.com/user-attachments/assets/d2a357a5-019e-4811-aebd-0b7b19f56b9c)
 
-- At 3840 × 2160: GPU error at split 12, after 1h 42min. Rendered again (only last split), and finished after 2h 13min. Total time: 4h 21min.
+- At 3840 × 2160: GPU error at split 12, after 1h 42min. Rendered again (only last split), and finished after 9min 42sec. Total time: 1h 54min.
 
 ### 96 splits (12 × 8):
 
 - At 2560 × 1440: render finished after 3h 23min.
-- At 3840 × 2160: GPU error at split 48, after 2h 8min. Rendered again (from split 48), and finished after 2h 13min. Total time: 4h 21min.
 
 ### 192 splits (16 x 12):
 
@@ -51,7 +51,7 @@ I have tested in RX570 4GB with Blender render different resolutions until get G
 
 ## Results:
 
-Blender rendered up to 880 × 460 (aprox.), while SRT rendered 3840 × 2160 on same computer, GPU, project and settings. Not tested 384 splits.
+Blender rendered up to 870 × 485 (aprox.), while SRT rendered 3840 × 2160 on same computer, GPU, project and settings. 
 
 Obviously, the more the splits, the more the amount of time. With 6 splits almost finishes 1080 resolution, in 38 minutes (which means that at 12 splits is more than enough to finish it). But if you render with 24 splits the same resolution, it took almost double the time than with 6 splits. So it is important to adjust number of splits for each project, in order to minimize render times. 
 
