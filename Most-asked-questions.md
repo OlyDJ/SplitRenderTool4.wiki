@@ -21,6 +21,7 @@ As a reference:
 - Crash before start render (when preparing the render): your GPU can't handle all the data you send to. You need to optimize your project.
 - Crash at first render: Again, too much data. You need to optimize your project.
 - Crash after first renders (during borders or first split renders): your GPU memory is filled (lets say) at 70%-80% before the render. Usually by disabling "Persistent Data" in Performance will be enough to render the scene. If not try to optimize your project just a little.
+- Computer hangup and must be rebooted manually: Disable "Persistent Data" in Performance.
 - Crash above 50%: almost there... Set Splits to a higher value (you can see the crop size in SRT Info panel).
 - Crash at final splits renders: congratulations! Set Splits to a higher value and you are ready to go!
 
