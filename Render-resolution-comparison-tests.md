@@ -15,17 +15,21 @@ I have tested in RX570 4GB with Blender render different resolutions until get G
 
 ## SRT4 render:
 
-### 6 splits (3 × 2): 
+### 4 splits (2 × 2): 
 
-![Test_02](https://github.com/user-attachments/assets/fda293b6-4e18-458a-9e09-a552dfb37708)
+![SRT Render - 1280 x 720](https://github.com/user-attachments/assets/2f4d9ac0-4fe9-4c87-a3b1-424f05596edf)
 
-- At 875 × 487: render finished after 16min.
-- At 1280 × 720: render finished after 23min.	
-- At 1920 × 1080: GPU error in last split, after 27min. Rendered again (only last split), and finished after 9min. Total time: 38min.
+- At 1280 × 720: render finished after 18min.
 
-### 24 splits (6 × 4): 
+![SRT Render - 1920 x 1080 - 4splits](https://github.com/user-attachments/assets/28bf3a36-60d6-4b7c-b13b-7b3fc1db2165)
 
-- At 1920 × 1080: render finished after 1h 12min.
+- At 1920 × 1080: render finished after 29min 20sec.
+
+### 12 splits (6 × 4): 
+
+![SRT Render - 1920 x 1080 - 12splits](https://github.com/user-attachments/assets/d1df18ec-f8c8-4607-b68e-988c1c45c3d8)
+
+- At 1920 × 1080: render finished after 57min.
 - At 2560 × 1440: GPU error at split 15, after 59min. Rendered again (only last 10 splits), and finished after 42min. Total time: 1h 41min.
 
 ### 96 splits (12 × 8):
