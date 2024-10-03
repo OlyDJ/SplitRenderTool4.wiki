@@ -4,7 +4,7 @@ Are you getting "System is out of GPU memory" error? Do you want/need to render 
 
 Supports Blender 4.1+, both Cycles and Eevee engines, and both OSX and Windows. (Blender versions below 4.1 as well as Linux systems had not been tested)
 
-SRT4 brings users the ability to get rid of "System is out of GPU memory" and render at 200% of your resolution by rendering split tiles. On the other hand, it allows users to animate Blender's render region area frame by frame along the timeline. It also brings the ability to render based on selected object/s region on screen, by analizing their location and scale on each frame.
+SRT4 brings users the ability to get rid of "System is out of GPU memory" and render even at 400% of your current resolution by rendering split tiles. On the other hand, it allows users to animate Blender's render region area frame by frame along the timeline. It also brings the ability to render based on selected object/s region on screen, by analyzing their location and scale on each frame.
 
 SRT goes far away from other similar add-ons, being able to render single frames as well as animations, and render higher resolutions with same hardware.
 
@@ -25,7 +25,7 @@ Split Render Tool 4 is the next generation of Split Render Tool add-on. It had b
 
 ### Split Render
 
-It is well known that split a render into several pieces and merge them later has issues with Denoising internal AI. Blender Denoising works by analising all the image, processing all pixels, and returning the final image. So when we split an image, it just analize those pixels, but AI does not know what is beyond them. The resulting image after merge all pieces will have at the borders some pixels that will not match with the rest of the image. Leaving us with a useless image.
+It is well known that split a render into several pieces and merge them later has issues with Denoising internal AI. Blender Denoising works by analyzing all the image, processing all pixels, and returning the final image. So when we split an image, it just analyze those pixels, but AI does not know what is beyond them. The resulting image after merge all pieces will have at the borders some pixels that will not match with the rest of the image. Leaving us with a useless image.
 
 SRT fixes that issue WITHOUT user interaction, using 2 different methods:
 
