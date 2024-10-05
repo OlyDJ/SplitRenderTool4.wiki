@@ -1,4 +1,4 @@
-I've used exact same project for both tests. It has 9 View Layers, with a lot of passes each of them. It has Simplify enabled to limit all textures to 1K, limit subdivisions to 3, and child particles to 0.5. Tested on a RX570 4GB and a RTX3060 12GB, so I've increased for the RTX textures to 2K, subdivisions to 6, and child particles to 1. 
+I've used exact same project for both tests. It has 9 View Layers, with a lot of passes each of them. It has Simplify enabled to limit all textures to 1K, limit subdivisions to 3, and child particles to 0.5. Tested on a RX570 4GB and a RTX3060 12GB, so I've disabled Simplify for the RTX. 
 
 I have tested in RX570 4GB with Blender render different resolutions until get GPU error, and it was between 850 × 474 and 875 × 487. That is key to see what SRT can do...
 
