@@ -38,41 +38,41 @@ If you don't want to start Terminal/CMD and close Blender automatically you can 
 
 2 - In "SRT Split Settings" tab:
 
-2.1 - "Split method" allows you to use Denoise nodes or to Render borders for final image
+![04_split_method](https://github.com/user-attachments/assets/18990cdf-59cb-4175-9132-e645fc51b289)
 
-2.2 - Select number of splits you want (Manual splits only works with Denoise node)
-
-2.3 - Press "Show tiles size" button, and change number of splits to always have a tile resolution not bigger than your test resolution (in this case, 850 × 474). Remember that less splits are always better (for render times)
+- "Split method" allows you to use Denoise nodes or to Render borders for final image
+- Select number of splits you want (Manual splits only works with Denoise node)
+- Press "Show tiles size" button, and change number of splits to always have a tile resolution not bigger than your test resolution (in this case, 850 × 474). Remember that less splits are always better (for render times)
 
 3 - In "SRT Options" tab:
 
-3.1 - Select if you want to "Use SRT Composition nodes" (directly with rendered tiles), or render final files (OpenEXR Multilayer, one per View Layer, with all enabled passes)
+![05_split_options](https://github.com/user-attachments/assets/4ea1063b-d8bc-435c-abe0-292476a663df)
 
-3.2 - If "Use SRT Composition nodes" is enabled:
+- Select if you want to "Use SRT Composition nodes" (directly with rendered tiles), or render final files (OpenEXR Multilayer, one per View Layer, with all enabled passes)
 
-3.2.1 - Select if you want to "Mute denoise nodes", that will help to speed up Blender's interface in high resolutions.
+If "Use SRT Composition nodes" is enabled:
 
-3.2.2 - Select if you want "Use nodes" enabled or not, again to speed up Blender's interface in high resolutions.
+- Select if you want to "Mute denoise nodes", that will help to speed up Blender's interface in high resolutions.
+- Select if you want "Use nodes" enabled or not, again to speed up Blender's interface in high resolutions.
 
-3.2 - If "Use SRT Composition nodes" is disabled:
+If "Use SRT Composition nodes" is disabled:
 
-3.2.1 - Select if you want to "Separate passes" into files instead of using Multilayer format.
+![06_split_options](https://github.com/user-attachments/assets/4f166452-0909-4e79-ae12-4c7091b9b63b)
 
-3.2.2 - If "Separate passes" is disabled:
+- Select if you want to "Separate passes" into files instead of using Multilayer format.
 
-3.2.2.1 - Select if you want to "Separate each View Layer into folders".
+If "Separate passes" is disabled:
 
-3.2.2 - If "Separate passes" is enabled:
+- Select if you want to "Separate each View Layer into folders".
 
-3.2.2.1 - Select if you want to "Separate each pass into folders".
+If "Separate passes" is enabled:
 
-3.2.3 - Select "Don't delete split images" if you want to save them (Composition file included).
+- Select if you want to "Separate each pass into folders".
+- Select "Don't delete split images" if you want to save them (Composition file included).
 
-3.3 - Select if you want to "Use Blender's output". Otherwise it creates a folder called like your Blender project, next to it.
-
-3.4 - Select if you want to "Overwrite existing files" (borders and splits only).
-
-3.5 - "Persistent Data" is a Blender setting, and it has a huge impact on high resolutions renders success. Disable it if computer hangsup or reboots it self.
+- Select if you want to "Use Blender's output". Otherwise it creates a folder called like your Blender project, next to it.
+- Select if you want to "Overwrite existing files" (borders and splits only).
+- "Persistent Data" is a Blender setting, and it has a huge impact on high resolutions renders success. Disable it if computer hangsup or reboots it self.
 
 ## ANIMATED BORDER
 
