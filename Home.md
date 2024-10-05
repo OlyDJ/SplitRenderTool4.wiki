@@ -6,6 +6,8 @@ Supports Blender 4.1+, both Cycles and Eevee engines, and both OSX and Windows. 
 
 SRT4 brings users the ability to get rid of "System is out of GPU memory" and render even at 400% of your current resolution by rendering split tiles. On the other hand, it allows users to animate Blender's render region area frame by frame along the timeline. It also brings the ability to render based on selected object/s region on screen, by analyzing their location and scale on each frame.
 
+![03_SplitRender](https://github.com/user-attachments/assets/2dea3a7f-0240-4c07-a957-53ce5666e606)
+
 SRT goes far away from other similar add-ons, being able to render single frames as well as animations, and render higher resolutions with same hardware.
 
 [Render Test: Blender max resolution: 850 × 474, SRT resolution: 3840 × 2160](https://github.com/OlyDJ/SplitRenderTool4/wiki/Render-resolution-comparison-tests)
