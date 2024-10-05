@@ -60,19 +60,30 @@ If "Use SRT Composition nodes" is disabled:
 ![06_split_options_2](https://github.com/user-attachments/assets/500ceb30-dbf3-4d37-85b5-86ae11578fef)
 
 - Select if you want to "Separate passes" into files instead of using Multilayer format.
-
-If "Separate passes" is disabled:
-
-- Select if you want to "Separate each View Layer into folders".
-
-If "Separate passes" is enabled:
-
-- Select if you want to "Separate each pass into folders".
+- Select if you want to "Separate each View Layer into folders" (If "Separate passes" is disabled).
+- Select if you want to "Separate each pass into folders" (If "Separate passes" is enabled).
 - Select "Don't delete split images" if you want to save them (Composition file included).
-
 - Select if you want to "Use Blender's output". Otherwise it creates a folder called like your Blender project, next to it.
 - Select if you want to "Overwrite existing files" (borders and splits only).
-- "Persistent Data" is a Blender setting, and it has a huge impact on high resolutions renders success. Disable it if computer hangsup or reboots it self.
+- "Persistent Data" is a Blender setting, and it has a huge impact on high resolutions renders success. Disable it if computer hangs up or reboots.
+
+4 - Prepare render:
+
+- Press CLI Render Frame or CLI Render Animation button
+
+![07_render_1](https://github.com/user-attachments/assets/ab11e999-7cd4-4343-a712-d503751e001c)
+
+- Select if you want to open Terminal/CMD. It will copy command line to clipboard, open Terminal or CMD, and close Blender automatically. Otherwise only copies the command to clipboard.
+- Select if you want to enable Cycles Debug information.
+
+5 - Start render:
+
+![09_render_3](https://github.com/user-attachments/assets/a19fb792-3f22-4263-a3bd-1b5f2306fd5d)
+
+- Open Terminal/CMD (if Open Terminal/CMD is disabled).
+- Paste clipboard to Terminal/CMD and press Enter.
+
+![08_render_2](https://github.com/user-attachments/assets/9bf0fd7a-f999-434d-8714-c7de9292ef49)
 
 ## ANIMATED BORDER
 
