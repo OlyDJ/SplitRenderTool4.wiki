@@ -57,7 +57,7 @@ If "Use SRT Composition nodes" is enabled:
 
 If "Use SRT Composition nodes" is disabled:
 
-![06_split_options](https://github.com/user-attachments/assets/42a2bc81-afc0-416c-b54d-bdcce2cdf374)
+![06_split_options_2](https://github.com/user-attachments/assets/500ceb30-dbf3-4d37-85b5-86ae11578fef)
 
 - Select if you want to "Separate passes" into files instead of using Multilayer format.
 
