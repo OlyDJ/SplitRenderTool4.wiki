@@ -51,7 +51,7 @@ I have tested in RX570 4GB with Blender render different resolutions until get G
 
 ## Results:
 
-Blender rendered up to 870 × 485 (aprox.), while SRT rendered 3840 × 2160 on same computer, GPU, project and settings. 
+Blender rendered up to 870 × 485 (aprox.), while SRT rendered 3840 × 2160 on same computer, GPU, project and settings. I didn't tested higher resolutions, but we can guess the results. I think I can render 8K resolution with around 40-50 splits, and so on...
 
 Obviously, the more the splits, the more the amount of time. At 1080 resolution, with 4 splits in 29min 20sec. Same resolution, but with 12 splits, took almost double the time. 4k resolution with 12 splits, 2h, while with 192 splits 6h. So it is important to adjust number of splits for each project, in order to minimize render times. 
 
@@ -75,8 +75,8 @@ SRT 3 splits (3 × 1):
 
 SRT 12 splits (4 × 3): 
 
-- At 15360 × 8640: render finished after 2 hours and 12 minutes.
+- At 15360 × 8640: render finished after 2 hours and 12 minutes, but failed in Composition stage due to corrupted tile 4 file. Rendered again (only that tile) in .
 
-Blender rendered up to 6016 × 3384 (aprox.), while SRT rendered up to 15360 × 8640 on same computer, GPU, project and settings. 
+Blender rendered up to 5850 × 3270 (approx.), while SRT rendered up to 15360 × 8640 on same computer, GPU, project and settings. 
 
-16K EXR Multilayer image, yes. With 8 View Layers, and a lot of passes each one of them. But here is the problem: 12 EXR split files rendered, 14.9GB. To be able to work with that, we need a really good computer (Blender's RAM memory reaches 300GB while previewing, only one View Layer, and it takes almost 6 minutes to show up). 
+16K EXR Multilayer image, yes. With 9 View Layers, and a lot of passes each one of them. But here is the problem: 12 EXR split files rendered, 14.9GB. To be able to work with that, we need a really good computer (Blender's RAM memory reaches 300GB while previewing, only one View Layer, and it takes almost 6 minutes to show up). 
