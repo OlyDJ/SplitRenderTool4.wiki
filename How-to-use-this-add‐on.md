@@ -16,6 +16,8 @@ If you don't want to start Terminal/CMD and close Blender automatically you can 
 
 # Errors
 
+SRT4 has some needs to render properly, so don't panic if you find something like this:
+
 ![srt_ERRORS](https://github.com/user-attachments/assets/11543a4f-6cb9-4e98-995c-3f2e9ca49859)
 
 ### - Persistent Data
