@@ -32,11 +32,11 @@ If you don't want to start Terminal/CMD and close Blender automatically you can 
 
 ### Setting up SRT
 
-1 - Enable SRT and select "Split render" in Render method.
+#### 1 - Enable SRT and select "Split render" in Render method.
 
 ![03_SplitRender](https://github.com/user-attachments/assets/2dea3a7f-0240-4c07-a957-53ce5666e606)
 
-2 - In "SRT Split Settings" tab:
+#### 2 - In "SRT Split Settings" tab:
 
 ![04_split_method](https://github.com/user-attachments/assets/18990cdf-59cb-4175-9132-e645fc51b289)
 
@@ -46,7 +46,7 @@ If you don't want to start Terminal/CMD and close Blender automatically you can 
 
 ![06_split_Show tiles size](https://github.com/user-attachments/assets/65222918-1d1f-4b5b-9403-143b8fb34b86)
 
-3 - In "SRT Options" tab:
+#### 3 - In "SRT Options" tab:
 
 ![05_split_options](https://github.com/user-attachments/assets/4ea1063b-d8bc-435c-abe0-292476a663df)
 
@@ -69,7 +69,7 @@ If "Use SRT Composition nodes" is disabled:
 - Select if you want to "Overwrite existing files" (borders and splits only).
 - "Persistent Data" is a Blender setting, and it has a huge impact on high resolutions renders success. Disable it if computer hangs up or reboots.
 
-4 - Prepare render:
+#### 4 - Prepare render:
 
 - Press CLI Render Frame or CLI Render Animation button
 
@@ -78,7 +78,7 @@ If "Use SRT Composition nodes" is disabled:
 - Select if you want to open Terminal/CMD. It will copy command line to clipboard, open Terminal or CMD, and close Blender automatically. Otherwise only copies the command to clipboard.
 - Select if you want to enable Cycles Debug information.
 
-5 - Start render:
+#### 5 - Start render:
 
 ![09_render_3](https://github.com/user-attachments/assets/a19fb792-3f22-4263-a3bd-1b5f2306fd5d)
 
