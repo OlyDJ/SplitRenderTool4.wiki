@@ -121,13 +121,10 @@ This is intend to animate Blender's border region scale and position along the t
 
 ![26_srt](https://github.com/user-attachments/assets/35ffda20-0e8e-4d87-a51e-024bcfc8f30f)
 
-#### 9 - Select if you want to "Create final composition" when render finish. This allows to add your original render to SRT group node instead of creating the nodes manually, and save space (images are cropped to Border region). Otherwise it will only render the images (not cropped, full resolution size)
-
-#### 12 - Select if you want to "Use Blender's output". Otherwise it creates a folder called like your Blender project, next to it.
-
-#### 13 - Select if you want to "Use ellipse mask" instead of square mask.
-
-#### 14 - Select mask fade amount.
+- Select if you want to "Create final composition" when render finish. This allows to add your original render to SRT group node instead of creating the nodes manually, and save space (images are cropped to Border region). Otherwise it will only render the images (not cropped, full resolution size)
+- Select if you want to "Use Blender's output". Otherwise it creates a folder called like your Blender project, next to it.
+- Select if you want to "Use ellipse mask" instead of square mask.
+- Select mask fade amount.
 
 # OBJECT BORDER
 
