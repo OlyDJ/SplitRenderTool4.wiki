@@ -1,4 +1,6 @@
-#### QUESTION:
+#### - SRT needs much more time to render exact same frame. Why?
+
+QUESTION: 
 
 I've tried the difference between render normally (F12) and with SRT splitting the image into 384 splits... Normal render took 30s to finish, while SRT needs almost 2 minutes. Is this normal? Because it is too much difference.
 
@@ -8,7 +10,9 @@ First of all, SRT (Split Render) is intended to work with very high resolutions 
 
 ----------------
 
-#### QUESTION:
+#### - I can't finish the render no matter how many splits.
+
+QUESTION:
 
 How can you managed to render a 16k image with just 12 splits? I've tried even 24 splits and render process crashes or Blender crashes. Any advice?
 
@@ -27,7 +31,9 @@ As a reference:
 
 ----------------
 
-#### QUESTION:
+#### - I get "Corrupted image file" error.
+
+QUESTION:
 
 After finished Splits tiles successfully, while compositing splits, I get "Corrupted image file" error. and I get that error even removing that tile and rendering it again. What's wrong?
 
@@ -39,7 +45,9 @@ Or the final image is 8k or higher, or your computer is a little slow (for whate
 
 ----------------
 
-#### QUESTION:
+#### - Animated Border render button is greyed.
+
+QUESTION:
 
 Why is "Render animated border" button greyed? I can not render anything...
 
@@ -50,7 +58,9 @@ You just need to create keyframes with "Add keyframe" button along the timeline,
 
 ----------------
 
-#### QUESTION:
+#### - Animated Border render button still greyed.
+
+QUESTION:
 
 Are you kidding me? Why is "Render animated border" button greyed even after keyframes creation? This add-on does not work (to not say that is a sh**...)
 
@@ -61,7 +71,9 @@ When you finish to create keyframes, press "Bake animation" button. The player s
 
 ----------------
 
-#### QUESTION:
+#### - Animated Border mask wrong location.
+
+QUESTION:
 
 While previewing the final composition (Animated border), why some frames are hided and/or the blurred mask (either square or ellipse) doesn't look right?
 
@@ -71,7 +83,9 @@ When baking is started, SRT takes the current Start and End frames to set Image 
 
 ----------------
 
-#### QUESTION:
+#### - No blur on image edges.
+
+QUESTION:
 
 I've set up Blur Edges to 30 pixels, but the final image has no blur on the edges at all. What happened?
 
@@ -82,7 +96,9 @@ You are trying to add a blur size bigger than the image, so the square borders w
 
 ----------------
 
-#### QUESTION:
+#### - Rendering time increases drastically only on some tiles.
+
+QUESTION:
 
 While rendering each part, takes (for example) around 30 seconds. Only sometimes, one of those parts, the rendering time increases drastically. Why?
 
