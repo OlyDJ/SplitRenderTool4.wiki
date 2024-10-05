@@ -67,17 +67,19 @@ Obviously, the more the splits, the more the amount of time. At 1080 resolution,
 
 - Above 5900 × 3300 (approx.): "Out of GPU memory" after 13min.
 
-SRT 3 splits (3 × 1): 
+## SRT4 render:
+
+### SRT 3 splits (3 × 1): 
 
 ![SRT Render RTX 2](https://github.com/user-attachments/assets/af40236b-79fc-43e8-ad09-028a9e017893)
 
 - At 8192 × 4608: render finished after 51min.
 
-SRT 12 splits (4 × 3): 
+### SRT 12 splits (4 × 3): 
 
 ![40_srt](https://github.com/user-attachments/assets/18629fb3-9df2-4497-be1f-0b152297ab54)
 
-- At 15360 × 8640: render finished after 2h 12min, but failed in Composition stage, but nothing to do with GPU.
+- At 15360 × 8640: render finished after 2h 12min, failed in Composition stage. But nothing to do with GPU.
 
 The error was a corrupted 4th tile file. So I removed that tile, and rendered again (only that tile): Same result, corrupted file. I've checked the image importing it to Composition Editor in a new Blender project, and the image is not corrupted at all. 
 
@@ -93,8 +95,8 @@ So at 15360 × 8640, tiles finished in 2h 10min, and in the other computer, Comp
 
 ## Results:
 
-Blender rendered up to 5850 × 3270 (approx.), while SRT rendered up to 15360 × 8640 on same computer (all tiles at least), GPU, project and settings. Since Ryzen 3 1200x can't handle that amount of data*, which is not related to Blender, SRT or GPU.
+Blender rendered up to 5850 × 3270 (approx.), while SRT rendered up to 15360 × 8640 on same computer (all tiles at least), GPU, project and settings. Since Ryzen 3 1200x can't handle that amount of data, which is not related to Blender, SRT or GPU.
 
 ![16K Composition Editor](https://github.com/user-attachments/assets/f7403a2d-7fd4-4876-ad01-d6b905c6854f)
 
-* 16K EXR Multilayer image, yes. With 9 View Layers, and a lot of passes each one of them. But here is the problem: 9 EXR split files rendered, 10.7GB. To be able to work with that, we need a really good computer (Blender's RAM memory reaches 150GB while previewing, only one View Layer, with Denoise nodes muted, and it takes almost 5 minutes to show up). 
+16K EXR Multilayer image, yes. With 9 View Layers, and a lot of passes each one of them. But here is the problem: 9 EXR split files rendered, 10.7GB. To be able to work with that, we need a really good computer (Blender's RAM memory reaches 150GB while previewing, only one View Layer, with Denoise nodes muted, and it takes almost 5 minutes to show up). 
