@@ -1,4 +1,4 @@
-### - SRT needs much more time to render exact same frame. Why?
+## - SRT needs much more time to render exact same frame. Why?
 
 QUESTION: 
 
@@ -10,7 +10,7 @@ First of all, SRT (Split Render) is intended to work with very high resolutions 
 
 ----------------
 
-### - I can't finish the render no matter how many splits.
+## - I can't finish the render no matter how many splits.
 
 QUESTION:
 
@@ -31,7 +31,7 @@ As a reference:
 
 ----------------
 
-### - I get "Corrupted image file" error.
+## - I get "Corrupted image file" error.
 
 QUESTION:
 
@@ -45,7 +45,7 @@ Or the final image is 8k or higher, or your computer is a little slow (for whate
 
 ----------------
 
-### - Animated Border render button is greyed.
+## - Animated Border render button is greyed.
 
 QUESTION:
 
@@ -58,7 +58,7 @@ You just need to create keyframes with "Add keyframe" button along the timeline,
 
 ----------------
 
-### - Animated Border render button still greyed.
+## - Animated Border render button still greyed.
 
 QUESTION:
 
@@ -71,7 +71,7 @@ When you finish to create keyframes, press "Bake animation" button. The player s
 
 ----------------
 
-### - Animated Border mask wrong location.
+## - Animated Border mask wrong location.
 
 QUESTION:
 
@@ -83,7 +83,7 @@ When baking is started, SRT takes the current Start and End frames to set Image 
 
 ----------------
 
-### - No blur on image edges.
+## - No blur on image edges.
 
 QUESTION:
 
@@ -96,7 +96,7 @@ You are trying to add a blur size bigger than the image, so the square borders w
 
 ----------------
 
-### - Rendering time increases drastically only on some tiles.
+## - Rendering time increases drastically only on some tiles.
 
 QUESTION:
 
