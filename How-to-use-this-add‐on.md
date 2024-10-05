@@ -18,17 +18,23 @@ Remember that 850 × 474 resolution...
 
 SRT can show render progress by using Blender in CLI mode (Command Line, or without GUI if you will). You have two render buttons, Frame or Animation, and next to them, another two (in red). 
 
+![01_buttons](https://github.com/user-attachments/assets/f1101867-60ce-48d7-aa96-cc8f8223ff90)
+
 The bigs ones (Frame and Animation) will prepare the scene, save the project, copy a command line to Clipboard, open Terminal/CMD and close Blender automatically, then paste into Terminal / right mouse into CMD and press Enter to start render. 
 
 The red ones will render directly, but no progress will show up, and Blender's interface will be blocked until render finishes. The only advantage it has this button is that after render finishes, SRT composition project will open automatically (if "Use SRT composition nodes" is enabled).
 
 If you want to change that behavior, you can go to Preferences - Add-ons - Split Render Tool 4 and disable "Set Command line render as default", which will switch buttons order in SRT panel.
 
-If you don't want to start Terminal/CMD and close Blender automatically you can go to Preferences - Add-ons - Split Render Tool 4 and disable "Set open Terminal/CMD as default", which will only copy the command to clipboard.  
+![02_add-on_setts](https://github.com/user-attachments/assets/731bb2c2-5aca-46d6-8366-3fb2ae8bfb47)
+
+If you don't want to start Terminal/CMD and close Blender automatically you can disable "Set open Terminal/CMD as default", which will only copy the command to clipboard.  
 
 ### Setting up SRT
 
-1 - Select "Split render" in Render method.
+1 - Enable SRT and select "Split render" in Render method.
+
+![03_SplitRender](https://github.com/user-attachments/assets/2dea3a7f-0240-4c07-a957-53ce5666e606)
 
 2 - In "SRT Split Settings" tab:
 
@@ -72,6 +78,8 @@ If you don't want to start Terminal/CMD and close Blender automatically you can 
 
 This is intend to animate Blender's border region scale and position along the timeline (feature not present in Blender). 
 
+0 - Enable SRT.
+
 1 - Select "Animated border" in Render method. And select Camera View in your Viewport.
 
 2 - Go to first frame you want to render.
@@ -103,6 +111,8 @@ This is intend to animate Blender's border region scale and position along the t
 ## OBJECT BORDER
 
 Animate Blender's border region by analyzing selected objects position on screen. 
+
+0 - Enable SRT.
 
 1 - Select "Object border" in Render method. And select Camera View in your Viewport.
 
