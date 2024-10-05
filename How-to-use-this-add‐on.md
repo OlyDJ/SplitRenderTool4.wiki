@@ -126,7 +126,7 @@ This is intend to animate Blender's border region scale and position along the t
 - Select if you want to "Use ellipse mask" instead of square mask.
 - Select mask fade amount.
 
-#### 9 - Prepare and render the scene. (Same steps as in [Split Render](https://github.com/user-attachments/assets/35ffda20-0e8e-4d87-a51e-024bcfc8f30f))
+#### 9 - Prepare and render the scene. (Same steps as in [Split Render](https://github.com/OlyDJ/SplitRenderTool4/wiki/How-to-use-this-add%E2%80%90on#4---prepare-render))
 
 # OBJECT BORDER
 
