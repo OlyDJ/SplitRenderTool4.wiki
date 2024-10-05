@@ -132,25 +132,33 @@ This is intend to animate Blender's border region scale and position along the t
 
 Animate Blender's border region by analyzing selected objects position on screen. 
 
-#### 0 - Enable SRT.
+#### 1 - Setup SRT:
 
-1 - Select "Object border" in Render method. And select Camera View in your Viewport.
+- Enable SRT, select "Object border" in Render method and select Camera View in your Viewport.
 
-2 - Select if you want to analyze with "Create container" (over selected objects), or directly selected objects (modifiers may slow down a lot the process in some situations).
+![30_srt](https://github.com/user-attachments/assets/d15f7def-221b-4e41-b50f-d17c61fe5493)
 
-3 - Select if you want to "Create final composition" when render finish. This allows to add your original render to SRT group node instead of creating the nodes manually, and save space (images are cropped to Border region). Otherwise it will only render the images (not cropped, full resolution size)
+- Select if you want to analyze with "Create container" (over selected objects), or directly selected objects (modifiers may slow down a lot the process in some situations).
 
-4 - Select if you want to "Use Blender's output". Otherwise it creates a folder called like your Blender project, next to it.
+![31_srt](https://github.com/user-attachments/assets/a030f086-dbdd-478a-8967-eda770463fbb)
 
-5 - Select if you want to "Use ellipse mask" instead of square mask.
+#### 2 - Options:
 
-6 - Select mask fade amount.
+![35_srt](https://github.com/user-attachments/assets/683e9010-e72f-43ad-b904-3836a791eb93)
 
-7 - Select mask margin amount.
+- Select if you want to "Create final composition" when render finish. This allows to add your original render to SRT group node instead of creating the nodes manually, and save space (images are cropped to Border region). Otherwise it will only render the images (not cropped, full resolution size)
+- Select if you want to "Use Blender's output". Otherwise it creates a folder called like your Blender project, next to it.
+- Select if you want to "Use ellipse mask" instead of square mask.
+- Select mask fade amount.
+- Select mask margin amount.
 
-8 - Select one or more objects.
+#### 3 - Bake animation:
 
-9 - Go to first frame of your animation (IMPORTANT).
+- Select one or more objects.
 
-10 - Press "Bake objects" button, and SRT will analyze all frames. Then you will have preview while scrolling the timeline.
+![32_srt](https://github.com/user-attachments/assets/22aa217f-af18-43e4-ba69-42ead17a033b)
 
+- Go to first frame of your animation (IMPORTANT).
+- Press "Bake objects" button, and SRT will ask you for Container size and location, and analyze all frames. Then you will have preview while scrolling the timeline.
+
+![33_srt](https://github.com/user-attachments/assets/f86f22d8-62a9-4d7f-82b4-00f3a6f5be1d)
