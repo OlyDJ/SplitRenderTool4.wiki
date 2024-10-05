@@ -1,8 +1,6 @@
-# SRT TUTORIAL
+# SPLIT RENDER
 
-## SPLIT RENDER
-
-### First steps
+## First steps
 
 We need to know how much screen can Blender and our GPU render on each project. This is key to get big resolutions without spending too much render time.
 
@@ -14,7 +12,7 @@ As example, we have a 4GB GPU, now just set a render resolution you think Blende
 Now you know (as an example) that in that project, with that GPU, Blender rendered successfully 850 × 474, and it can't render at 875 × 487.
 Remember that 850 × 474 resolution...
 
-### Command line render
+## Command line render
 
 SRT can show render progress by using Blender in CLI mode (Command Line, or without GUI if you will). You have two render buttons, Frame or Animation, and next to them, another two (in red). 
 
@@ -30,7 +28,7 @@ If you want to change that behavior, you can go to Preferences - Add-ons - Split
 
 If you don't want to start Terminal/CMD and close Blender automatically you can disable "Set open Terminal/CMD as default", which will only copy the command to clipboard.  
 
-### Setting up SRT
+## Setting up SRT
 
 #### 1 - Enable SRT and select "Split render" in Render method.
 
@@ -87,7 +85,7 @@ If "Use SRT Composition nodes" is disabled:
 
 ![08_render_2](https://github.com/user-attachments/assets/9bf0fd7a-f999-434d-8714-c7de9292ef49)
 
-## ANIMATED BORDER
+# ANIMATED BORDER
 
 This is intend to animate Blender's border region scale and position along the timeline (feature not present in Blender). 
 
@@ -121,7 +119,7 @@ This is intend to animate Blender's border region scale and position along the t
 
 14 - Select mask fade amount.
 
-## OBJECT BORDER
+# OBJECT BORDER
 
 Animate Blender's border region by analyzing selected objects position on screen. 
 
