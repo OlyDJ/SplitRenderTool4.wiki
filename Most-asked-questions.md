@@ -29,6 +29,18 @@ As a reference:
 
 QUESTION:
 
+After finished Splits tiles successfully, while compositing splits, I get "Corrupted image file" error. and I get that error even removing that tile and rendering it again. What's wrong?
+
+ANSWER:
+
+Corrupted file can occur, of course, but before remove that file, try to open it in Composition Editor, in a new Blender file. Check each View Layer, and each pass. If it is ok then the problem may be that your processor and ram can't handle that resolution.
+
+Or the final image is 8k or higher, or your computer is a little slow (for whatever reason). 
+
+----------------
+
+QUESTION:
+
 Why is "Render animated border" button greyed? I can not render anything...
 
 ANSWER:
