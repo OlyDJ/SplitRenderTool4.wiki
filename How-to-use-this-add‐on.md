@@ -174,6 +174,6 @@ Animate Blender's border region by analyzing selected objects position on screen
 
 ![33_srt](https://github.com/user-attachments/assets/f86f22d8-62a9-4d7f-82b4-00f3a6f5be1d)
 
-#### 9 - Prepare and render the scene:
+#### 4 - Prepare and render the scene:
 
 - Same steps as in [Split Render](https://github.com/OlyDJ/SplitRenderTool4/wiki/How-to-use-this-add%E2%80%90on#4---prepare-render).
