@@ -46,9 +46,9 @@ Remember that 850 × 474 resolution...
 
 #### 3 - In "SRT Options" tab:
 
-![05_split_options](https://github.com/user-attachments/assets/4ea1063b-d8bc-435c-abe0-292476a663df)
-
 - Select if you want to "Use SRT Composition nodes" (directly with rendered tiles), or render final files (OpenEXR Multilayer, one per View Layer, with all enabled passes)
+
+![05_split_options](https://github.com/user-attachments/assets/4ea1063b-d8bc-435c-abe0-292476a663df)
 
 If "Use SRT Composition nodes" is enabled:
 
@@ -63,6 +63,9 @@ If "Use SRT Composition nodes" is disabled:
 - Select if you want to "Separate each View Layer into folders" (If "Separate passes" is disabled).
 - Select if you want to "Separate each pass into folders" (If "Separate passes" is enabled).
 - Select "Don't delete split images" if you want to save them (Composition file included).
+
+Common options:
+
 - Select if you want to "Use Blender's output". Otherwise it creates a folder called like your Blender project, next to it.
 - Select if you want to "Overwrite existing files" (borders and splits only).
 - "Persistent Data" is a Blender setting, and it has a huge impact on high resolutions renders success. Disable it if computer hangs up or reboots.
@@ -132,6 +135,7 @@ This is intend to animate Blender's border region scale and position along the t
 
 - Select if you want to "Create final composition" when render finish. This allows to add your original render to SRT group node instead of creating the nodes manually, and save space (images are cropped to Border region). Otherwise it will only render the images (not cropped, full resolution size)
 - Select if you want to "Use Blender's output". Otherwise it creates a folder called like your Blender project, next to it.
+- Select if you want to "Overwrite existing files".
 - Select if you want to "Use ellipse mask" instead of square mask.
 - Select mask fade amount.
 
@@ -159,6 +163,7 @@ Animate Blender's border region by analyzing selected objects position on screen
 
 - Select if you want to "Create final composition" when render finish. This allows to add your original render to SRT group node instead of creating the nodes manually, and save space (images are cropped to Border region). Otherwise it will only render the images (not cropped, full resolution size)
 - Select if you want to "Use Blender's output". Otherwise it creates a folder called like your Blender project, next to it.
+- Select if you want to "Overwrite existing files".
 - Select if you want to "Use ellipse mask" instead of square mask.
 - Select mask fade amount.
 - Select mask margin amount.
