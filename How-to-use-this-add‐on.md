@@ -89,7 +89,7 @@ If "Use SRT Composition nodes" is disabled:
 
 This is intend to animate Blender's border region scale and position along the timeline (feature not present in Blender). 
 
-#### 1 - Setup SRT - Animation Border
+#### 1 - Setup SRT - Animation Border:
 
 - Enable SRT and select "Animated border" in Render method. And select Camera View in your Viewport.
 
@@ -128,7 +128,7 @@ This is intend to animate Blender's border region scale and position along the t
 
 ![26_srt](https://github.com/user-attachments/assets/35ffda20-0e8e-4d87-a51e-024bcfc8f30f)
 
-#### 5 - Border Options
+#### 5 - Border Options:
 
 - Select if you want to "Create final composition" when render finish. This allows to add your original render to SRT group node instead of creating the nodes manually, and save space (images are cropped to Border region). Otherwise it will only render the images (not cropped, full resolution size)
 - Select if you want to "Use Blender's output". Otherwise it creates a folder called like your Blender project, next to it.
