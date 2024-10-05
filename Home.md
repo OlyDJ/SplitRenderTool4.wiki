@@ -1,6 +1,6 @@
 ## Split Render Tool 4 ‐ Blender Add-on
 
-![SRT_logo_01 1080p_2](https://github.com/user-attachments/assets/07807a15-8498-4afd-85d4-230e4412b953)
+![SRT_Logo_4k-3-thin](https://github.com/user-attachments/assets/a731364b-c32d-416f-a7a7-86429a1de3a7)
 
 Are you getting "System is out of GPU memory" error? Do you want/need to render a 32K image? Did you render a sequence in which one object is wrong, but you don't want to render the whole sequence again? Do you have some older graphics cards (2GB, 4GB, etc) that can't process any of your projects? Split Render Tool is the add-on you need.
 
