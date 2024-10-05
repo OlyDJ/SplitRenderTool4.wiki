@@ -1,18 +1,4 @@
-# SPLIT RENDER
-
-## First steps
-
-We need to know how much screen can Blender and our GPU render on each project. This is key to get big resolutions without spending too much render time.
-
-So first step is to determine what frame/shot has the most resources consumption, and we can do it easily by looking at render stats bar, the amount of polygons for each frame.
-As example, we have a 4GB GPU, now just set a render resolution you think Blender can't render, lets say 1280 × 720, and do a regular render (not with SRT).
-- If render is finished, set resolution higher, test again, and keep doing that until you get "Out of GPU" error.
-- If you get "Out of GPU" set resolution to a lower value, test again, and keep doing that until Blender finish the render.
-
-Now you know (as an example) that in that project, with that GPU, Blender rendered successfully 850 × 474, and it can't render at 875 × 487.
-Remember that 850 × 474 resolution...
-
-## Command line render
+# Command line render
 
 SRT can show render progress by using Blender in CLI mode (Command Line, or without GUI if you will). You have two render buttons, Frame or Animation, and next to them, another two (in red). 
 
@@ -27,6 +13,20 @@ If you want to change that behavior, you can go to Preferences - Add-ons - Split
 ![02_add-on_setts](https://github.com/user-attachments/assets/731bb2c2-5aca-46d6-8366-3fb2ae8bfb47)
 
 If you don't want to start Terminal/CMD and close Blender automatically you can disable "Set open Terminal/CMD as default", which will only copy the command to clipboard.  
+
+# SPLIT RENDER
+
+## First steps
+
+We need to know how much screen can Blender and our GPU render on each project. This is key to get big resolutions without spending too much render time.
+
+So first step is to determine what frame/shot has the most resources consumption, and we can do it easily by looking at render stats bar, the amount of polygons for each frame.
+As example, we have a 4GB GPU, now just set a render resolution you think Blender can't render, lets say 1280 × 720, and do a regular render (not with SRT).
+- If render is finished, set resolution higher, test again, and keep doing that until you get "Out of GPU" error.
+- If you get "Out of GPU" set resolution to a lower value, test again, and keep doing that until Blender finish the render.
+
+Now you know (as an example) that in that project, with that GPU, Blender rendered successfully 850 × 474, and it can't render at 875 × 487.
+Remember that 850 × 474 resolution...
 
 ## Setting up SRT
 
