@@ -44,6 +44,8 @@ If you don't want to start Terminal/CMD and close Blender automatically you can 
 - Select number of splits you want (Manual splits only works with Denoise node)
 - Press "Show tiles size" button, and change number of splits to always have a tile resolution not bigger than your test resolution (in this case, 850 × 474). Remember that less splits are always better (for render times)
 
+![06_split_Show tiles size](https://github.com/user-attachments/assets/65222918-1d1f-4b5b-9403-143b8fb34b86)
+
 3 - In "SRT Options" tab:
 
 ![05_split_options](https://github.com/user-attachments/assets/4ea1063b-d8bc-435c-abe0-292476a663df)
