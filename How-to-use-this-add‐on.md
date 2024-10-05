@@ -14,6 +14,26 @@ If you want to change that behavior, you can go to Preferences - Add-ons - Split
 
 If you don't want to start Terminal/CMD and close Blender automatically you can disable "Set open Terminal/CMD as default", which will only copy the command to clipboard.  
 
+# Errors
+
+![srt_ERRORS](https://github.com/user-attachments/assets/11543a4f-6cb9-4e98-995c-3f2e9ca49859)
+
+### - Persistent Data
+
+While not necessarily an error, depending on your intentions, may be. If your computer hangs up or reboots while rendering, try to disable it, works 90% of the times (if you already followed "First steps" at the top). 
+
+### - File Format
+
+SRT4 only renders in "OpenEXR" and "OpenEXR Multilayer" formats for best results. If File Format is set to other than "OpenEXR Multilayer", SRT will always use "OpenEXR", no matter what is selected. To get rid of that error just select any of OpenEXR formats.
+
+### - Denoise
+
+SRT4 needs Denoise to be enable while using "Denoise node" split method. Enable it in Render Properties - Sampling.
+
+### - Denoising passes
+
+Same again, SRT4 needs Denoising passes. Enable them in Render Properties - Passes.
+
 # SPLIT RENDER
 
 ## First steps
@@ -183,22 +203,3 @@ Animate Blender's border region by analyzing selected objects position on screen
 
 - Same steps as in [Split Render](https://github.com/OlyDJ/SplitRenderTool4/wiki/How-to-use-this-add%E2%80%90on#4---prepare-render).
 
-# Errors
-
-![srt_ERRORS](https://github.com/user-attachments/assets/11543a4f-6cb9-4e98-995c-3f2e9ca49859)
-
-### - Persistent Data
-
-While not necessarily an error, depending on your intentions, may be. If your computer hangs up or reboots while rendering, try to disable it, works 90% of the times (if you already followed "First steps" at the top). 
-
-### - File Format
-
-SRT4 only renders in "OpenEXR" and "OpenEXR Multilayer" formats for best results. If File Format is set to other than "OpenEXR Multilayer", SRT will always use "OpenEXR", no matter what is selected. To get rid of that error just select any of OpenEXR formats.
-
-### - Denoise
-
-SRT4 needs Denoise to be enable while using "Denoise node" split method. Enable it in Render Properties - Sampling.
-
-### - Denoising passes
-
-Same again, SRT4 needs Denoising passes. Enable them in Render Properties - Passes.
