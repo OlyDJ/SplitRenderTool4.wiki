@@ -30,7 +30,7 @@ Remember that 850 × 474 resolution...
 
 ## Setting up SRT
 
-#### 1 - Enable SRT and select "Split render" in Render method.
+#### 1 - Enable SRT:
 
 ![03_SplitRender](https://github.com/user-attachments/assets/2dea3a7f-0240-4c07-a957-53ce5666e606)
 
