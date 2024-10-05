@@ -1,10 +1,10 @@
 ## Split Render Tool 4 ‐ Blender Add-on
 
-![SRT_logo_01 1080p](https://github.com/user-attachments/assets/4de01db1-1818-478a-b5b9-347562e01e45)
+![SRT_logo_01 1080p_2](https://github.com/user-attachments/assets/07807a15-8498-4afd-85d4-230e4412b953)
 
 Are you getting "System is out of GPU memory" error? Do you want/need to render a 32K image? Did you render a sequence in which one object is wrong, but you don't want to render the whole sequence again? Do you have some older graphics cards (2GB, 4GB, etc) that can't process any of your projects? Split Render Tool is the add-on you need.
 
-Supports Blender 4.1+, both Cycles and Eevee engines, and both OSX and Windows. (Blender versions below 4.1 as well as Linux systems had not been tested)
+Supports Blender 4.1+, single frame and animations, both Cycles and Eevee engines, and both OSX and Windows. (Blender below 4.1 and Linux had not been tested)
 
 SRT4 brings users the ability to get rid of "System is out of GPU memory" and render even at 400% of your current resolution by rendering split tiles. On the other hand, it allows users to animate Blender's render region area frame by frame along the timeline. It also brings the ability to render based on selected object/s region on screen, by analyzing their location and scale on each frame.
 
