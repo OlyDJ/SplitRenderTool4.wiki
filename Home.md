@@ -64,8 +64,6 @@ Options:
 
 This feature will save you a lot of render time. After a render, it can happen that some object is wrong, or you forgot to hide something, or just want to change some texture. You can create Border Region keyframes along the timeline (just like any other property). First you need to create keyframes using the in-built Keyframe System, then you must bake the animation (to process the rest of frames).
 
-![24_srt](https://github.com/user-attachments/assets/c160c92c-5001-4922-89ad-b1c53d3d301c)
-
 ![25_srt](https://github.com/user-attachments/assets/95cf4e99-2ebd-4c1c-8d8e-b98a443d284f)
 
 Add-on preferences:
