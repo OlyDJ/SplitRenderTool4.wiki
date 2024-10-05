@@ -12,7 +12,7 @@ SRT goes far away from other similar add-ons, being able to render single frames
 
 ![01_buttons](https://github.com/user-attachments/assets/f1101867-60ce-48d7-aa96-cc8f8223ff90)
 
-[Blender vs SRT render tests: Blender max resolution: 850 × 474, SRT resolution: 3840 × 2160](https://github.com/OlyDJ/SplitRenderTool4/wiki/Render-resolution-comparison-tests)
+[Blender vs SRT render tests: Blender max resolution: 850 × 474, SRT resolution: 3840 × 2160 = more than 450%](https://github.com/OlyDJ/SplitRenderTool4/wiki/Render-resolution-comparison-tests)
 
 #### VRAM NOTE:
 
