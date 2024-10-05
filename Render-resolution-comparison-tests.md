@@ -95,4 +95,6 @@ So at 15360 × 8640, tiles finished in 2h 10min, and in the other computer, Comp
 
 Blender rendered up to 5850 × 3270 (approx.), while SRT rendered up to 15360 × 8640 on same computer (all tiles at least), GPU, project and settings. Since Ryzen 3 1200x can't handle that amount of data*, which is not related to Blender, SRT or GPU.
 
+![16K Composition Editor](https://github.com/user-attachments/assets/f7403a2d-7fd4-4876-ad01-d6b905c6854f)
+
 * 16K EXR Multilayer image, yes. With 9 View Layers, and a lot of passes each one of them. But here is the problem: 9 EXR split files rendered, 10.7GB. To be able to work with that, we need a really good computer (Blender's RAM memory reaches 300GB while previewing, only one View Layer, and it takes almost 6 minutes to show up). 
