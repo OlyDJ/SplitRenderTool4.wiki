@@ -63,12 +63,15 @@ Obviously, the more the splits, the more the amount of time. At 1080 resolution,
 
 ## Blender render:
 
-- Above 6144 × 3456: "Out of GPU memory" after 13min.
+![SRT Render RTX 1](https://github.com/user-attachments/assets/2d6a97fa-d25d-4b00-b8f2-3973809eeb6a)
 
-SRT 6 splits (3 × 2): 
+- Above 5900 × 3300 (approx.): "Out of GPU memory" after 13min.
 
-- At 6144 × 3456: render finished after 26min.
-- At 8192 × 4608: render finished after 56min.
+SRT 3 splits (3 × 1): 
+
+![SRT Render RTX 2](https://github.com/user-attachments/assets/af40236b-79fc-43e8-ad09-028a9e017893)
+
+- At 8192 × 4608: render finished after 51min.
 
 SRT 12 splits (4 × 3): 
 
