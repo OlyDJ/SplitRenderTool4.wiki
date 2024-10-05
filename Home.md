@@ -84,11 +84,15 @@ Options:
 
 This feature is similar to Animated Border. Select one or more objects and bake the animation (to process the rest of frames). 
 
+![31_srt](https://github.com/user-attachments/assets/a030f086-dbdd-478a-8967-eda770463fbb)
+
 Add-on preferences:
 
 - **Show Info panel**: Enabled will show a new panel in which you can check Resolution size and Render Border Region size.
 
 Options:
+
+![35_srt](https://github.com/user-attachments/assets/683e9010-e72f-43ad-b904-3836a791eb93)
 
 - Preview Render Region while scrolling the timeline, like animating any object property (after bake).
 - **Create final composition**: One group node for each enabled View Layer (with all its passes), ready to add the original image sequence.
