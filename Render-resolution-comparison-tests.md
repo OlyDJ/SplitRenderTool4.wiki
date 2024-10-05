@@ -79,15 +79,15 @@ SRT 12 splits (4 × 3):
 
 - At 15360 × 8640: render finished after 2h 12min, but failed in Composition stage, but nothing to do with GPU.
 
-![41_srt](https://github.com/user-attachments/assets/39afcbbf-0c25-4110-b984-18870b52a02e)
-
 The error was a corrupted 4th tile file. So I removed that tile, and rendered again (only that tile): Same result, corrupted file. I've checked the image importing it to Composition Editor in a new Blender project, and the image is not corrupted at all. 
 
-![42_srt](https://github.com/user-attachments/assets/870a984b-ab99-4fa8-b3b0-2d7148b07671)
+![41_srt](https://github.com/user-attachments/assets/39afcbbf-0c25-4110-b984-18870b52a02e)
 
 The reason is Ryzen 3 1200x processor, which can't handle that amount of data, and Blender has timeouts for some processes (like View Layers list of an EXR file), so it eventually doesn't find any View Layer in the list (since the list has not been retrieved yet).
 
 I've copied all 9 tiles along with Blender project to my other computer (Ryzen 5 5600x, OSX Sonoma, RX570 4GB), and rendered again (since no tile is overwrited, the process continues at Composition stage). No error occurred, 4th tile is not corrupted. 
+
+![42_srt](https://github.com/user-attachments/assets/870a984b-ab99-4fa8-b3b0-2d7148b07671)
 
 So at 15360 × 8640, tiles finished in 2h 10min, and in the other computer, Composition finished in 44min. Total time: 2h 54min.
 
