@@ -75,8 +75,18 @@ SRT 3 splits (3 × 1):
 
 SRT 12 splits (4 × 3): 
 
-- At 15360 × 8640: render finished after 2 hours and 12 minutes, but failed in Composition stage due to corrupted tile 4 file. Rendered again (only that tile) in .
+- At 15360 × 8640: render finished after 2h 12min, but failed in Composition stage, but nothing to do with GPU.
 
-Blender rendered up to 5850 × 3270 (approx.), while SRT rendered up to 15360 × 8640 on same computer, GPU, project and settings. 
+The error was a corrupted 4th tile file. So I removed that tile, and rendered again (only that tile): Same result, corrupted file. I've checked the image importing it to Composition Editor in a new Blender project, and the image is not corrupted at all. 
 
-16K EXR Multilayer image, yes. With 9 View Layers, and a lot of passes each one of them. But here is the problem: 12 EXR split files rendered, 14.9GB. To be able to work with that, we need a really good computer (Blender's RAM memory reaches 300GB while previewing, only one View Layer, and it takes almost 6 minutes to show up). 
+The reason is Ryzen 3 1200x processor, which can't handle that amount of data, and Blender has timeouts for some processes (like View Layers list of an EXR file), so it eventually doesn't find any View Layer in the list (since the list has not been retrieved yet).
+
+I've copied all 9 tiles along with Blender project to my other computer (Ryzen 5 5600x, OSX Sonoma, RX570 4GB), and rendered again (since no tile is overwrited, the process continues at Composition stage). No error occurred, 4th tile is not corrupted. 
+
+So at 15360 × 8640, tiles finished in 2h 10min, and in the other computer, Composition finished in 38min. Total time: 2h 48min.
+
+## Results:
+
+Blender rendered up to 5850 × 3270 (approx.), while SRT rendered up to 15360 × 8640 on same computer (all tiles at least), GPU, project and settings. Since Ryzen 3 1200x can't handle that amount of data*, which is not related to Blender, SRT or GPU.
+
+* 16K EXR Multilayer image, yes. With 9 View Layers, and a lot of passes each one of them. But here is the problem: 9 EXR split files rendered, 10.7GB. To be able to work with that, we need a really good computer (Blender's RAM memory reaches 300GB while previewing, only one View Layer, and it takes almost 6 minutes to show up). 
