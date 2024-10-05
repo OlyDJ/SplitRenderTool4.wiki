@@ -89,41 +89,51 @@ If "Use SRT Composition nodes" is disabled:
 
 This is intend to animate Blender's border region scale and position along the timeline (feature not present in Blender). 
 
-0 - Enable SRT.
+#### 1 - Enable SRT and select "Animated border" in Render method. And select Camera View in your Viewport.
 
-1 - Select "Animated border" in Render method. And select Camera View in your Viewport.
+![10_ANIM_BORDER](https://github.com/user-attachments/assets/8cc1bb30-77d4-4b6e-af54-fdf1aa99a801)
 
-2 - Go to first frame you want to render.
+#### 2 - Set Start and End frames in Blender.
 
-3 - Adjust Border region to your needs.
+![12_Start_End](https://github.com/user-attachments/assets/d80f559b-5a73-43c1-8bad-f57d96190ab2)
 
-4 - Press "Create keyframe" button in SRT panel.
+#### 3 - Scroll to start frame, adjust Border region to your needs and press "Add keyframe" button.
 
-5 - Scroll until last frame you want to render.
+![11_Keyframes](https://github.com/user-attachments/assets/61810c63-5ffd-46ec-8542-8f91cc449f12)
 
-6 - Adjust Border region to your needs.
+![20_srt](https://github.com/user-attachments/assets/358f7aa8-e34e-4995-972f-9886d3194403)
 
-7 - Press "Create keyframe" button in SRT panel.
+#### 4 - Scroll until last frame, adjust Border region again, and add another keyframe.
 
-8 - Press "Bake animation" button, and SRT will analyze all frames. Then you will have preview while scrolling the timeline.
+![22_srt](https://github.com/user-attachments/assets/e3c76d17-3ff5-42d7-9126-8650b86c8070)
 
-9 - Add as many keyframes as you need, and re bake each time to see changes.
+#### 5 - Press "Bake animation" button, and SRT will analyze all frames. Then you will have preview while scrolling the timeline.
 
-10 - When you finish go to SRT Options panel.
+![24_srt](https://github.com/user-attachments/assets/c160c92c-5001-4922-89ad-b1c53d3d301c)
 
-11 - Select if you want to "Create final composition" when render finish. This allows to add your original render to SRT group node instead of creating the nodes manually, and save space (images are cropped to Border region). Otherwise it will only render the images (not cropped, full resolution size)
+#### 6 - Scroll along the animation to check the bake.
 
-12 - Select if you want to "Use Blender's output". Otherwise it creates a folder called like your Blender project, next to it.
+![25_srt](https://github.com/user-attachments/assets/95cf4e99-2ebd-4c1c-8d8e-b98a443d284f)
 
-13 - Select if you want to "Use ellipse mask" instead of square mask.
+#### 7 - Add more keyframes if you need and bake again each time to see changes.
 
-14 - Select mask fade amount.
+#### 8 - When you finish go to SRT Options panel.
+
+![26_srt](https://github.com/user-attachments/assets/35ffda20-0e8e-4d87-a51e-024bcfc8f30f)
+
+#### 9 - Select if you want to "Create final composition" when render finish. This allows to add your original render to SRT group node instead of creating the nodes manually, and save space (images are cropped to Border region). Otherwise it will only render the images (not cropped, full resolution size)
+
+#### 12 - Select if you want to "Use Blender's output". Otherwise it creates a folder called like your Blender project, next to it.
+
+#### 13 - Select if you want to "Use ellipse mask" instead of square mask.
+
+#### 14 - Select mask fade amount.
 
 # OBJECT BORDER
 
 Animate Blender's border region by analyzing selected objects position on screen. 
 
-0 - Enable SRT.
+#### 0 - Enable SRT.
 
 1 - Select "Object border" in Render method. And select Camera View in your Viewport.
 
