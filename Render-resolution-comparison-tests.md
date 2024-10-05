@@ -97,4 +97,4 @@ Blender rendered up to 5850 × 3270 (approx.), while SRT rendered up to 1536
 
 ![16K Composition Editor](https://github.com/user-attachments/assets/f7403a2d-7fd4-4876-ad01-d6b905c6854f)
 
-* 16K EXR Multilayer image, yes. With 9 View Layers, and a lot of passes each one of them. But here is the problem: 9 EXR split files rendered, 10.7GB. To be able to work with that, we need a really good computer (Blender's RAM memory reaches 300GB while previewing, only one View Layer, and it takes almost 6 minutes to show up). 
+* 16K EXR Multilayer image, yes. With 9 View Layers, and a lot of passes each one of them. But here is the problem: 9 EXR split files rendered, 10.7GB. To be able to work with that, we need a really good computer (Blender's RAM memory reaches 150GB while previewing, only one View Layer, with Denoise nodes muted, and it takes almost 5 minutes to show up). 
