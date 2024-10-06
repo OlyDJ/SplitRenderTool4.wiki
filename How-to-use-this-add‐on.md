@@ -205,3 +205,21 @@ Animate Blender's border region by analyzing selected objects position on screen
 
 - Same steps as in [Split Render](https://github.com/OlyDJ/SplitRenderTool4/wiki/How-to-use-this-add%E2%80%90on#4---prepare-render).
 
+# SRT COMPOSITION NODES
+
+![SRT_Compo_1](https://github.com/user-attachments/assets/431e9bbe-1c14-429d-afcc-30264d91b951)
+
+If Composition nodes option is used on any render method, after render SRT will create a new project. 
+
+![SRT_Compo_2](https://github.com/user-attachments/assets/af32f618-22be-41a5-8582-91eb463fcd6c)
+
+All tiles are merged into a group (one per View Layer) that contains all its passes, ready to start compositing.
+
+![SRT_Compo_3](https://github.com/user-attachments/assets/b74ea8ba-f6c2-453b-9054-845c610c7660)
+
+![SRT_Compo_6](https://github.com/user-attachments/assets/82bfac51-29d7-4a88-ad92-7b246afb0c56)
+
+From there you just need to add Alpha Nodes and combine your layers.
+
+![SRT_Compo_7](https://github.com/user-attachments/assets/76783880-0b72-4f21-81a1-32abb4ab8ff1)
+
