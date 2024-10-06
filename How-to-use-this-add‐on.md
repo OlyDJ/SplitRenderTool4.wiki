@@ -223,3 +223,8 @@ From there you just need to add Alpha Nodes and combine your layers.
 
 ![SRT_Compo_7](https://github.com/user-attachments/assets/76783880-0b72-4f21-81a1-32abb4ab8ff1)
 
+You have a button to mute/unmute all Denoise nodes at once, which is very useful at high resolutions.
+
+![SRT_Compo_9](https://github.com/user-attachments/assets/78e3f1f3-2229-45af-9fd9-75579dab9ac0)
+
+![SRT_Compo_8](https://github.com/user-attachments/assets/9abe5961-40a5-4848-ab7a-e9d9a3c8e1c7)
