@@ -18,7 +18,7 @@ SRT goes far away from other similar add-ons, being able to render single frames
 
 #### VRAM NOTE:
 
-SRT DOES NOT REDUCE VRAM DATA! What you send to VRAM will remain the same. The key is that because it renders tiles, that does reduce drastically the amount of data that VRAM creates during rendering. This means that while you are able to render just a portion of that frame, SRT will allow you to render full image at higher resolutions (result sometimes looks even like a joke).
+SRT DOES NOT REDUCE VRAM DATA! What you send to VRAM will remain the same. The key is that because it renders tiles, that does reduce drastically the amount of data that Blender creates during rendering. This means that as long as you are able to render just a portion of that frame, SRT will allow you to render full image at higher resolutions (result sometimes looks even like a joke).
 
 ## Functionalities:
 
