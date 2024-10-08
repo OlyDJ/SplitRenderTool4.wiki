@@ -110,9 +110,9 @@ Options:
 
 ## Links:
 
-- Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool4
+- Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool4 - NOT YET
 - BlenderMarket: https://blendermarket.com/products/split-render-tool-4 
-- Video: https://youtu.be/YtLWObFs2yU 
+- Video: NOT YET
 
 ## Documentation:
 
