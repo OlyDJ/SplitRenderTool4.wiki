@@ -112,7 +112,6 @@ Options:
 
 - BlenderMarket: https://blendermarket.com/products/split-render-tool-4 
 - Gumroad: https://oliviercrespo.gumroad.com/l/SplitRenderTool4
-
 - Video Tutorial - Split Render: https://youtu.be/U-_8DvFi1Cc
 - Video Tutorial - Animated Border: https://youtu.be/00WSpuSFuCc
 - Video Tutorial - Object Border: https://youtu.be/ZUvxEAylMtw
