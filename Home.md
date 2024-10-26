@@ -43,6 +43,7 @@ SRT fixes that issue WITHOUT user interaction, using 2 different methods:
 
 - **Denoise Node**: Fix splits by using Denoising passes and Denoise node (Recommended).
 - **Border Render**: Fix splits by rendering extra images (Old method, slow, requires more disk space).
+- **Denoise Borders**: Fix splits by mixing both methods. It does not render extra images (Combined image with IA Denoise is used), and to fix the splits it uses Denoise nodes. If you want Blender IA Denoising in your renders, this is the best solution. You can set the size of the borders and blur amount with this method.
 
 Add-on preferences:
 
@@ -64,7 +65,8 @@ Options:
 - **Don't delete split images**: Only with "Use SRT Composition nodes" disabled. By default, after render final images, SRT deletes all splits and borders automatically. 
 - **Use Blender's output**: By default SRT creates a directory where your .blend file is and with the same name as output for render. Enabled, this option will take Blender's output instead. 
 - **Overwrite existing files**: This applies only to splits and borders, not to final images in any case. When disabled and if render crashes, init again SRT render, it will check and skip from render each existing split.
-- **Show tiles size**: Show render border region by activating Camera View. 
+- **Show tiles size**: Show render tiles region by activating Camera View. 
+- **Show borders size**: Show render borders region by activating Camera View. 
 
 ### Animated Border Render
 
