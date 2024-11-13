@@ -1,5 +1,12 @@
 ## SRT4 CHANGELOG
 
+### v4.0.4
+
+- Added "Switch to Denoise Nodes" option to Compositing Editor panel. When rendering with Denoise Borders method, you have both Denoise Borders and Denoise Nodes by using this option.
+- Added "Mute/Unmute Crop nodes" option to Compositing Editor panel. Using Object or Animated methods, if there is no blur on edges, or if black instead of alpha, use this option.
+- Added "Custom N-Side panel label" option to Preferences (seems to be annoying large labels?).
+- "Fixed" Object and Animated methods not removing .blend1 temporal compositing files.
+
 ### v4.0.3
 
 - Added new Documentation panel. It includes link to Documentation and links to SRT tutorials. 
