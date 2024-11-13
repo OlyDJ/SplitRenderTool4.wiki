@@ -1,10 +1,22 @@
-SRT4 CHANGELOG
+## SRT4 CHANGELOG
 
-v4.0:
+### v4.0.3
 
-- Initial release
+- Added new Documentation panel. It includes link to Documentation and links to SRT tutorials. 
+- Added "Documentation links" switch to hide it from N-View panel. You can enable it again from SRT preferences (Same as Info panel).
+- Added "Borders Size" info next to "Tiles Size" in Split Render method.
+- Fixed "Mute/Unmute Denoise nodes" state.
 
-v4.0.1
+### v4.0.2
+
+- Added "Denoise Borders" Split Method. Render Borders uses Combined image with IA Denoising, but needs more disk space, more time to render and has some issues with transparency in some situations. Denoise Nodes solves those issues by using Noisy Image along Denoise nodes, but IA Denoising is ignored. Denoise Borders mixes both methods. It uses Combined image, so IA Denoising is present. But instead of render borders, it uses Noisy image to fix the borders. The result is almost the same as rendering with IA Denoising.
+- Added "Border Size" option to Denoise Borders split method. You can set the borders size, which is useful at high splits number.
+- Added "Show Borders size" option next to "Show tiles size" in Split Render method.
+- Added "Solve Warning" buttons for each SRT Warning. Just to speed up a little the workflow.
+- Added "Ignore Persistent Data warning" button. If you have no issues while rendering, why do you need to have that on screen?
+- Fixed minor bugs.
+
+### v4.0.1
 
 - Fixed Persistent Data panel incorrect location.
 - "Object Border": Added Bake button verification and Warning info. Now if object/s does not contain mesh output (ex: only instances), the button is greyed out, and a warning appears. You can add "Realize instances" nodes if you want.
@@ -19,18 +31,6 @@ v4.0.1
 - Fixed SRT Compositing Editor panel showing in Shader Editor and Geometry Nodes Editor too (now only in Composition Editor).
 - Fixed SRT Compositing Editor "Mute/Unmute" button not showing up if "Use Nodes" had not been enabled in that particular project.
 
-v4.0.2
+### v4.0:
 
-- Added "Denoise Borders" Split Method. Render Borders uses Combined image with IA Denoising, but needs more disk space, more time to render and has some issues with transparency in some situations. Denoise Nodes solves those issues by using Noisy Image along Denoise nodes, but IA Denoising is ignored. Denoise Borders mixes both methods. It uses Combined image, so IA Denoising is present. But instead of render borders, it uses Noisy image to fix the borders. The result is almost the same as rendering with IA Denoising.
-- Added "Border Size" option to Denoise Borders split method. You can set the borders size, which is useful at high splits number.
-- Added "Show Borders size" option next to "Show tiles size" in Split Render method.
-- Added "Solve Warning" buttons for each SRT Warning. Just to speed up a little the workflow.
-- Added "Ignore Persistent Data warning" button. If you have no issues while rendering, why do you need to have that on screen?
-- Fixed minor bugs.
-
-v4.0.3
-
-- Added new Documentation panel. It includes link to Documentation and links to SRT tutorials. 
-- Added "Documentation links" switch to hide it from N-View panel. You can enable it again from SRT preferences (Same as Info panel).
-- Added "Borders Size" info next to "Tiles Size" in Split Render method.
-- Fixed "Mute/Unmute Denoise nodes" state.
+- Initial release
