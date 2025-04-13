@@ -9,7 +9,7 @@
 
 ---------
 
-v4.0.5
+### v4.0.5
 
 NOTE: This is a fast update, just to be able to enable and use SRT. Blender 4.4 has broken the core of SRT. As far as I tested (not too much, sorry but I'm dealing with personal problems) only Animated Border feature does not work, the rest seems to be ok (some little issues, but usable). I will update it again soon.
 
