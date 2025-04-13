@@ -69,6 +69,6 @@ NOTE: This is a fast update, just to be able to enable and use SRT. Blender 4.4 
 
 ---------
 
-### v4.0:
+### v4.0
 
 - Initial release
