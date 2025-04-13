@@ -1,5 +1,28 @@
 ## SRT4 CHANGELOG
 
+### v4.0.6
+
+- Blender 4.4 fully supported.
+- Changed "Enable SRT" methods.
+- Fixed Animated Border feature not working in Blender 4.4.
+- Fixed minor bugs.
+
+---------
+
+v4.0.5
+
+NOTE: This is a fast update, just to be able to enable and use SRT. Blender 4.4 has broken the core of SRT. As far as I tested (not too much, sorry but I'm dealing with personal problems) only Animated Border feature does not work, the rest seems to be ok (some little issues, but usable). I will update it again soon.
+
+- Fixed Enable SRT bug. 
+- Fixed Object Border feature.
+- Fixed some buttons not working.
+- Source code improvements.
+- Fixed "Switch to Denoise Nodes" button being a preview switch between SRT on and SRT off. 
+- Optimized "Switch to Denoise Nodes" to be available only when rendered with that method.
+- Added "Preview Original" button to switch between SRT On/Off.
+
+---------
+
 ### v4.0.4
 
 - Added "Switch to Denoise Nodes" option to Compositing Editor panel. When rendering with Denoise Borders method, you have both Denoise Borders and Denoise Nodes by using this option.
@@ -7,12 +30,16 @@
 - Added "Custom N-Side panel label" option to Preferences (seems to be annoying large labels?).
 - "Fixed" Object and Animated methods not removing .blend1 temporal compositing files.
 
+---------
+
 ### v4.0.3
 
 - Added new Documentation panel. It includes link to Documentation and links to SRT tutorials. 
 - Added "Documentation links" switch to hide it from N-View panel. You can enable it again from SRT preferences (Same as Info panel).
 - Added "Borders Size" info next to "Tiles Size" in Split Render method.
 - Fixed "Mute/Unmute Denoise nodes" state.
+
+---------
 
 ### v4.0.2
 
@@ -22,6 +49,8 @@
 - Added "Solve Warning" buttons for each SRT Warning. Just to speed up a little the workflow.
 - Added "Ignore Persistent Data warning" button. If you have no issues while rendering, why do you need to have that on screen?
 - Fixed minor bugs.
+
+---------
 
 ### v4.0.1
 
@@ -37,6 +66,8 @@
 - Added more info to some popups.
 - Fixed SRT Compositing Editor panel showing in Shader Editor and Geometry Nodes Editor too (now only in Composition Editor).
 - Fixed SRT Compositing Editor "Mute/Unmute" button not showing up if "Use Nodes" had not been enabled in that particular project.
+
+---------
 
 ### v4.0:
 
