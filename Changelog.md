@@ -1,5 +1,11 @@
 ## SRT4 CHANGELOG
 
+### v4.5.0
+
+- Added Blender 4.5+ compatibility.
+
+---------
+
 ### v4.0.6
 
 - Blender 4.4 fully supported.
